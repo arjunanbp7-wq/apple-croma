@@ -1,0 +1,1193 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Croma</title>
+            <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+            <style>
+                body{
+                    margin: 0;
+                    background: #111;
+                    font-family: Arial,sans-serif;
+                }
+                /*Navbar*/
+
+                .navbar{
+                    width: 100%;
+                    background: #000;
+                    padding: 12px 25px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    position: fixed;
+                    top: 0;
+                    left: 0;
+                    z-index: 1000;
+                }
+
+                .navbar-left{
+                    display: flex;
+                    align-items: center;
+                    gap: 20px;
+                }
+
+                 .logo{
+                    height: 35px;
+
+                }
+            
+            .menu-btn{
+                font-size: 22px;
+                cursor: pointer;
+                color: #fff;
+            }
+
+            .search-box input{
+                padding: 10px;
+                width: 320px;
+                border-radius: 20px;
+                border: none;
+                outline: none;
+            }
+
+            .navbar-right{
+                display: flex;
+                align-items: center;
+                gap: 20px;
+                font-size: 18px;
+            }
+
+            .navbar-right span{
+                color: white;
+                font-size: 22px;
+            }
+
+            .icon-cart svg{
+                fill: white;
+            }
+
+            /*APPLE SECTION */
+            .apple-header{
+                width: 100%;
+                margin-top: 80px;
+                display: flex;
+                justify-content: center;
+            }
+
+         .apple-inner{
+            width: 90%;
+            max-width: 1200px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 0;
+            gap: 20px;
+         }
+         
+         .apple-logo{
+            width: 90px;
+            height: auto;
+            opacity: 0.9;
+         }
+
+         .apple-text h2{
+            margin: 0;
+            font-size: 30px;
+            font-weight: 600;
+            color:#fff;
+
+         }
+
+         .breadcrumb{
+            margin: 0;
+            opacity: 0.7;
+            color: #ddd;
+            font-size: 14px;
+         }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            /*SLIDER*/
+            .slider-container{
+                margin-top: 100px;
+                display: flex;
+                justify-content: center;
+                width: 100%;
+            }
+
+            .swiper{
+                width: 90%;
+                max-width: 1200px;
+                border-radius: 12px;
+                overflow: hidden;
+            }
+
+            .swiper-slide img{
+                width: 100%;
+                border-radius: 12px;
+            }
+         
+            .swiper-pagination-bullet{
+            background:white;
+            opacity: 0.6;
+         }
+
+         .swiper-pagination-bullet-active {
+            background:white;
+            opacity: 1;
+         }
+   /*EXCLUSIVE OFFERS */
+
+   .exclusive-offers{
+    width: 90%;
+    margin: 70px auto;
+    color: #fff;
+
+   }
+
+   .exclusive-offers h2{
+    font-size: 28px;
+    margin-bottom: 20px;
+
+   }
+
+   .offer-swiper{
+    width: 100%;
+    position: relative;
+    padding: 20px 0 40px;
+   }
+
+   .offer-card{
+    display: flex;
+    justify-content: center;
+    
+   }
+
+   
+
+   .offer-img{
+    width: 100%;
+    max-width: 550px;
+    border-radius: 16px;
+    display: block;
+
+   }
+
+ 
+
+ 
+  /*NAVIGATION ARROWS*/
+
+
+
+  
+   .offer-arrow{
+
+
+    color: white;
+    background: rgba(0,255,140,0.2);
+    border-radius: 50%;
+    box-shadow: 0 0 15px rgba(0,255,140,0.6);
+    transform: scale(0.9);
+   }
+
+  
+
+   .offer-arrow:hover{
+    background: rgba(0,255,140,0.6);
+    box-shadow:0 0 25px rgba(0,255,140,1);
+    transform: scale(1);
+   }
+
+   /*LATEST LAUNCHES*/
+
+   .latest-launches{
+     width: 90%;
+    margin: 70px auto;
+    color: #fff;
+    
+   }
+   
+   .latest-launches h2{
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: white;
+
+
+}
+
+/* FAVOURITE PRODUCTS*/
+
+.launches-container{
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+
+.launch-img{
+    width: 48%;
+    border-radius: 10px;
+}
+
+/*SECOND SECTION  CARDS*/
+
+.card-small{
+    
+    border-radius: 12px;
+    overflow: hidden;
+    background: #111;
+    transition: 0.3s ease;
+}
+
+.card-small img{
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: 0.35s ease;
+}
+
+
+
+.card-big{
+    height: 360px;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #111;
+    transition: 0.3s ease;
+
+}
+
+.card-big img{
+    width: 100%;
+    height:auto;
+    display: block;
+    transition: 0.3s ease;
+}
+
+/*MORE FROM IPHONES*/
+
+.more-iphone-card img{
+    width: 100%;
+    max-width: 493px;
+    height: auto;
+    max-height: 457px;
+    border-radius: 12px;
+    display: block;
+    object-fit: cover;
+}
+
+   
+
+/*MORE FROM APPLE*/
+
+.more-apple-card img{
+    width: 100%;
+    max-width: 368px;
+    height: auto;
+    max-height: 457px;
+    border-radius: 12px;
+    display: block;
+    object-fit: cover;
+}
+
+
+
+/*APPLE ACCESORIES*/
+.accessory-card {
+    background: #181818;
+   border-radius: 14px;
+   padding: 18px;
+   color: white;
+   width: 100%;
+
+   border: 1.5px solid white;
+   transition: 0.3s ease;
+}
+
+.accessory-card:hover{
+    border-color: #00ff8c;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    transform: translateY(-6px);
+}
+
+.acc-img{
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    margin-bottom: 14px;
+}
+/*TEXT*/
+
+.accessory-card h3{
+    font-size: 16px;
+    font-weight: 500;
+    min-height: 45px;
+}
+
+.price{
+    font-size: 18px;
+    margin: 8px 0;
+}
+
+.old-price{
+    text-decoration: line-through;
+    opacity: 0.6;
+    font-size: 14px;
+}
+
+.stars{
+    font-size: 16px;
+    color: #00ff8c;
+}
+
+ /*ARROWS*/
+
+ .accessorySwiper{
+    position: relative;
+    padding-top: 50px;
+    margin-bottom: 40px;
+    overflow: visible;
+ }
+
+.acc-prev,
+.acc-next{
+    position: absolute;
+    top:0;
+    transform: translateY(-50%);
+    width: 28px;
+    height: 28px;
+    background: white;
+    color: black;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    z-index: 20;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+
+.acc-prev{
+    right: 40px;
+}
+
+.acc-next{
+    right: 0;
+} 
+
+.acc-prev::after{
+    content: "<";
+}
+
+.acc-next::after{
+    content: ">";
+}
+
+
+/*WHY BUY SECTION*/
+.why-buy{
+    width: 90%;
+    margin: 70px auto;
+    color: white;
+}
+
+.why-buy h2{
+    font-size: 28px;
+    margin-bottom: 20px
+}
+
+/*ACCORDION*/
+
+
+    .accordion {
+        width: 100%;
+    }
+
+    .accordion-item {
+        border-bottom: 1px solid #ddd;
+        padding: 0;
+    }
+
+    .accordion-header {
+        width: 100%;
+        background: none;
+        color: rgb(78, 72, 72);
+        border: none;
+        font-size: 1.1rem;
+        font-weight: 600;
+        padding: 15px 0;
+        text-align: left;
+        cursor: pointer;
+        outline: none;
+        transition: color 0.3s;
+    }
+
+    .accordion-header.active {
+        color:wheat;
+    }
+
+    .accordion-content {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.35s ease;
+    }
+
+    .accordion-content p {
+        padding: 0 0 15px 0;
+        margin: 0;
+        color:white;
+        line-height: 1.6;
+    }
+
+    .flush-accordion .accordion-item {
+        border-radius: 0;
+        border-left: none;
+        border-right: none;
+    }
+
+
+
+
+/*CONNECT WITHUS*/
+.connect-section{
+    width: 90%;
+    margin: 60px auto;
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.connect-section h3{
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.email-box {
+    display: flex;
+    width: 100%;
+    max-width: 350px;
+    background: white;
+    border-radius: 10px;
+    overflow:hidden;
+}
+
+.email-box input{
+    flex: 1;
+    padding: 12px;
+    border: none;
+    outline: none;
+}
+
+.email-box button{
+    width: 50px;
+    border: none;
+    background: black;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.social-icons{
+    margin-top: 20px;
+    display: flex;
+    gap: 18px;
+    font-size: 26px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </style>
+    </head>
+    <body>
+
+<!--NAVBAR-->
+
+<div class="navbar">
+    <div class="navbar-left">
+        <span class="menu-btn">☰</span>
+
+        <!--LOGO-->
+        <img src="croma logo.svg" class="logo" alt="logo" >
+        
+        <div class="search-box">
+            <input type="text" placeholder="What are you looking for ?">
+        </div>
+    </div>
+
+    <div class="navbar-right">
+        <span>📍 Mumbai</span>
+        <span>👤</span>
+       <span class="icon-cart">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="#fff">
+        <path d="M7 4h-2l-3 7v2h2l3-7h2l3 7h12v-2l-12-7h-2zM7 22c1.104 0 1.99-.896 1.99-2s-.886-2-1.99-2-2 .896-2 2 .896 2 2 2zm10 0c1.104 0 1.99-.896 1.99-2s-.886-2-1.99-2-2 .896-2 2 .896 2 2 2z"/>
+    </svg>
+</span>
+        
+        
+    </div>
+</div>
+
+
+<!--APPLE BRAND HEADER-->
+
+<div class="apple-header">
+    <div class="apple-inner">
+        <img src="apple logo.webp" class="apple-logo">
+
+        <div class="apple-text">
+            <p class="breadcrumb">Croma > Top Brands > Apple</p>
+        </div>
+    </div>
+</div>
+
+<!--SLIDER SECTION-->
+<div class="slider-container">
+    <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+                <img src="airpod section.webp">
+            </div>
+
+            <div class="swiper-slide">
+                <img src="macsection.webp">
+            </div>
+
+         <div class="swiper-slide">
+            <img src="ipad section.webp">
+         </div>
+
+         <div class="swiper-slide">
+            <img src="watch section.webp">
+         </div>
+        
+        </div>
+   
+   
+   <!--DOTS-->
+   <div class="swiper-pagination hero-pagination"></div>
+
+   </div>
+</div>
+
+<!--EXCLUSIVE OFFERS SECTION-->
+<div class="exclusive-offers">
+    <h2>Exclusive Store Offers For You</h2>
+
+<div class="swiper offerSwiper">
+    <div class="swiper-wrapper">
+
+        <!--Card1-->
+        <div class="swiper-slide offer-card">
+            <img src="iphone16.webp" class="offer-img">
+        </div>
+
+ <!--CARD2-->
+<div class="swiper-slide offer-card">
+    <img src="iphone17.webp" class="offer-img">
+    </div>
+
+  <!--CARD3-->
+  <div class="swiper-slide offer-card">
+    <img src="pro3.webp" class="offer-img">
+  </div>  
+
+  <!--CARD 4-->
+  <div class="swiper-slide offer-card">
+    <img src="air4.webp" class="offer-img">
+  </div>
+
+  <!--CARD 5-->
+  <div class="swiper-slide offer-card">
+    <img src="se3.webp" class="offer-img">
+  </div>
+
+  <!--CARD 6-->
+  <div class="swiper-slide offer-card">
+    <img src="ipad 11.webp" class="offer-img">
+  </div>
+
+</div>
+
+<!--ARROWS-->
+<div class="swiper-button-prev offer-arrow"></div>
+<div class="swiper-button-next offer-arrow"></div>
+</div>
+</div>
+
+<!--LATEST LAUNCHES-->
+
+<section class="latest-launches">
+    <h2>Latest Launches</h2>
+
+    <div class="launches-container">
+        <img src="latest launches.webp" class="launch-img">
+        <img src="latest launches 2.webp" class="launch-img">
+    </div>
+</section>
+
+<!--FAVOURITE PRODUCTS-->
+<section class="latest-launches">
+    <h2>Shop Your Favourite Apple Products Online</h2>
+
+
+<div class="launches-container">
+    <img src="ip16.webp" class="launch-img">
+    <img src="ip16e.webp" class="launch-img">
+</div>
+</section>
+
+<!--SECOND LINE  SMALL CARDS--->
+
+<section class="latest-launches">
+    <div class="launches-container" style="display: grid; grid-template-columns: repeat(4,1fr); gap: 14px;">
+        
+        <div class="card-small">
+            <img src="m4.webp">
+        </div>
+
+        <div class="card-small">
+            <img src="pad.webp">
+        </div>
+
+        <div class="card-small">
+            <img src="watch se3.webp">
+        </div>
+
+        <div class="card-small">
+            <img src="apr3.webp">
+        </div>
+
+    </div>
+</section>
+
+<!--THIRD LINE BIG CARDS-->
+<section class="latest-launches">
+    <div class="launches-conatiner" style="display: grid;grid-template-columns: repeat(2,1fr); gap: 14px; margin-top: 28px;">
+
+        <div class="card-big">
+            <img src="watch series.webp">
+        </div>
+
+        <div class="card-big">
+            <img src="pro16.webp">
+        </div>
+    </div>
+</section>
+
+<!--MORE FROM IPHONES-->
+
+<section class="latest-launches">
+    <h2>More From iphones</h2>
+
+    <div class="launches-container"
+    style="display: grid; grid-template-columns: repeat(3,1fr);gap: 14px; margin-top: 20px;">
+ 
+    <div class="card-small more-iphone-card">
+    <img src="ip15.webp">
+    </div>
+
+    <div class="card-small more-iphone-card">
+        <img src="ip14.webp">
+    </div>
+
+    <div class="card-small more-iphone-card">
+        <img src="ip13.webp">
+    </div>
+    </div>
+    </section>
+
+    <!--MORE FROM APPLE-->
+    <section class="latest-launches">
+        <h2>More From Apple</h2>
+
+        <div class="launches-container"
+        style="display: grid;grid-template-columns: repeat(4,1fr); gap: 14px; margin-top: 20px;">
+    
+    <div class="card-small more-apple-card">
+        <img src="macbook.webp">
+    </div>
+    
+    <div class="card-small more-apple-card">
+        <img src="ipad new.webp">
+    </div>
+
+    <div class="card-small more-apple-card">
+        <img src="pods.webp">
+    </div>
+
+    <div class="card-small more-apple-card">
+        <img src="ultra.webp">
+    </div>
+
+    
+    
+</div>
+    </section>
+
+    
+    
+<!--APPLE ACCESSORIES-->
+<section class="latest-launches">
+    <h2>Apple Accessories</h2>
+
+    <div class="swiper accessorySwiper ">
+        <div class="swiper-wrapper">
+
+            <!--CARD1-->
+            <div class="swiper-slide accessory-card">
+                <img src="acc1.webp" class="acc-img">
+                <h3>Apple MUQ93ZM/A Type C to Lightning 1M</h3>
+                <p class="price">₹1,900.00</p>
+                <div class="stars">★★★☆☆</div>
+            </div>
+ 
+            <!--CARD 2-->
+
+            <div class="swiper-slide accessory-card">
+                <img src="acc2.webp" class="acc-img">
+                <h3>Apple HomePod Mini</h3>
+                <p class="price">₹10,490.00 <span class="old-price">₹10,900.00</span></p>
+                <div class="stars">★★★★★</div>
+            </div>
+
+
+
+            <!--CARD3-->
+
+            <div class="swiper-slide accessory-card">
+                <img src="acc3.webp" class="acc-img">
+                <h3>Apple Pro Pencil for iPad</h3>
+                <p class="price">₹11,900.00</p>
+                <div class="stars">★★★★★</div>
+            </div>
+
+
+            <!---CARD4-->
+            <div class="swiper-slide accessory-card">
+                <img src="acc4.webp" class="acc-img">
+                <h3>Apple HomePod (2nd Gen)</h3>
+                <p class="price">₹30,990.00 <span class="old-price">₹32,900.00</span></p>
+                <div class="stars">★★★★★</div>
+            </div>
+
+            <!--CARD5-->
+
+            <div class="swiper-slide accessory-card">
+                <img src="acc5.webp" class="acc-img">
+                <h3>Apple HomePod (2nd Hen)</h3>
+                <p class="price">₹30,900.00<span class="old-price">₹32,900.00</span></p>
+                <div class="stars">★★★★★</div>
+            </div>
+        
+            </div>
+
+            <!--ARROWS-->
+            
+        
+                    <div class="acc-prev"></div>
+                    <div class="acc-next"></div>
+
+                    <!--PAGINATION-->
+                    <div class="swiper-pagination"></div>
+                    
+
+
+    </div>
+</section>
+
+
+<!--WHY BUY APPLE PRODUCTS(ACCORDION)-->
+<section class="why-buy container my-5">
+    
+
+<div class="accordion flush-accordion">
+
+    <div class="accordion-item">
+
+        <button class="accordion-header">
+            Why buy Apple Products online from Croma ?
+         </button>
+    
+    <div class="accordion-content">
+
+        <p>Selecting the ideal Apple product is easy and convenient at Croma. You can browse Apple Watches, 
+                    MacBooks, iPads, and iPhones in person at your local store or shop online at croma.com 
+                    for doorstep delivery. To assist you in choosing Apple products that fit your lifestyle, 
+                    our knowledgeable staff can walk you through features, specifications, and performance requirements. 
+                    Owning Apple products is convenient and worry-free with EMI plans, exchange offers, and 
+                    seasonal discounts. ZipCare benefits, such as extended warranty, device protection, and 
+                    hassle-free setup, add further peace of mind. To complete your Apple ecosystem, you can also 
+                    look at accessories like cases, chargers, cables, and AirPods while you're browsing.
+                </p>
+             </div>
+             </div>
+
+             <div class="accordion-item">
+                <button class="accordion-header">
+                    Explore Apple Products - iPhones, MacBook, iPads and accessories
+                </button>
+                <div class="accordion-content">
+                    <p>Apple has built its reputation on combining cutting-edge technology with sleek, minimalist design to deliver products that enhance everyday life. You can explore the complete range of Apple products, which includes the well-known iPhone, robust MacBook computers, and adaptable iPads. To enhance your experience, the Apple stores and Croma stores also carry Apple Watches and essential accessories like AirPods, chargers, and cables.
+
+                    </p>
+                </div>
+             </div>
+           
+
+             <div class="accordion-item">
+                <button class="accordion-header">
+                    Latest Apple iPhone Series - iPhone 17, 16, and more
+                </button>
+                <div class="accordion-content">
+                    <p>Apple iPhones are renowned for their robust construction, cutting-edge features, and dependable operation. The iphone 17 offers notable speed and imaging enhancements thanks to its potent 4.0 GHz Apple A19 chip, dual 48MP + 48MP rear camera, 18MP front camera, and 3561mAh battery. A 3.5GHz Apple A18 Bionic, a comparable dual 48MP + 12MP rear and 12MP front camera configuration, and a 3349mAh battery power. For reliable daily performance, the iPhone 16 also has a 3.2GHz A17 Bionic, two 12MP rear cameras, a 12MP front camera, and a 3279mAh battery. You can learn more about these Apple products online or get a hands-on look at them in an Apple store or a Croma store.
+
+                    </p>
+                </div>
+             </div>
+
+             <div class="accordion-item">
+                <button class="accordion-header">
+                    Apple iPads
+                </button>
+                <div class="accordion-content">
+                    <p>The iPad is a flexible multitasking Apple product that fills the gap between smartphones and laptops. You can learn more about Apple iPads, such as the iPad Pro, iPad Air, iPad Mini, and the standard iPad, online or in person at an Apple store or Croma store. The M2 chip-powered Apple iPad Pro is ideal for professionals, while the iPad Air strikes a balance between portability and power. Additionally, the standard Apple iPad ensures affordability without sacrificing quality, and the Apple iPad Mini is perfect for travel.
+
+                    </p>
+                </div>
+             </div>
+
+
+             <div class="accordion-item">
+                <button class="accordion-header">
+                    Apple MacBooks
+                </button>
+                <div class="accordion-content">
+                    <p>The performance, dependability, and sophisticated design of Apple MacBooks are well-known. Apple Silicon chips like the M3 and M4 found in the most recent MacBook Air and MacBook Pro provide speed, efficiency, and extended battery life. The Apple MacBook Pro satisfies the needs of professionals in design, coding, or video editing, while the Apple MacBook Air is also lightweight for portability. Additionally, Apple MacBooks continue to be the preferred choice for productivity and entertainment due to their sharp Retina displays and macOS integration. For a hands-on experience, you can examine Apple MacBooks online or in person at an Apple store or a Croma store.
+
+                    </p>
+                </div>
+             </div>
+
+
+             <div class="accordion-item">
+                <button class="accordion-header">
+                    Apple Accessories - AirPods, chargers, cables and more
+                </button>
+                <div class="accordion-content">
+                    <p>Apple accessories add style and convenience to devices. Rich sound, noise cancellation, and seamless connectivity throughout the Apple ecosystem are features of the Apple AirPods and Apple AirPods Pro 3. While keyboards, covers, and cases enhance usability and protection, fast chargers and cables keep your Apple products charged. You can test out and receive professional advice on all Apple products at an Apple store or a Croma store.
+
+                    </p>
+                </div>
+             </div>
+
+           
+             <div class="accordion-item">
+                <button class="accordion-header">
+                    Best offers, exchange deals and no cost EMI on Apple Devices at Croma
+                </button>
+                <div class="accordion-content">
+                    <p>Croma offers amazing discounts on Apple products that are customised for each customer. You can take advantage of time-limited packages, value-added deals, and seasonal promotions that make upgrading simpler. trade-in options allow you to update your Apple collection while receiving immediate benefits. You can confidently browse, evaluate, and select the ideal Apple product thanks to Croma's emphasis on convenience.
+
+                    </p>
+                </div>
+             </div>
+
+
+
+
+
+
+
+
+            </div>
+
+</section>
+
+<!--CONNECT WITH US-->
+<section class="connect-section">
+    <h3>Connect with Us</h3>
+
+    <!--EMAIL BOX-->
+    <div class="email-box">
+        <input type="email" placeholder="Enter Your Email">
+        <button>&gt;</button>
+    </div>
+
+ <!--SOCIAL ICONS-->
+<div class="social-icons">
+    <i class="fa-brands fa-facebook-f"></i>
+    <i class="fa-brands fa-twitter"></i>
+    <i class="fa-brands fa-instagram"></i>
+    <i class="fa-brands fa-youtube"></i>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--Swiper js-->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+
+var mySwiper=new Swiper(".mySwiper",{
+    loop:true,
+    effect:"fade",
+    fadeEffect:{
+        crossFade:true
+    },
+    autoplay:{
+        delay:3000,
+        disableOnInteraction:false
+    },
+    speed:1000,
+    pagination:{
+        el:".hero-pagination",
+        clickable:true
+    }
+});
+
+ var offerSwiper = new Swiper(".offerSwiper", {
+        slidesPerView: 2,         // Show 2 cards at a time
+        spaceBetween: 20,         // Gap between cards
+        loop: true,   
+        speed:900,
+        
+        autoplay:{
+            delay:3500,
+            disableOnInteraction:false
+        },
+
+        navigation: {
+            nextEl: ".swiper-button-next",
+            prevEl: ".swiper-button-prev",
+        },
+
+        pagination: {
+            el: ".offerSwiper.swiper-pagination",
+            clickable: true,
+        },
+
+        breakpoints: {
+            0: { slidesPerView: 1 },      // Mobile: show 1
+            768: { slidesPerView: 2 }     // Tablet & Desktop: show 2
+        }
+    });
+
+    var accessorySwiper=new Swiper(".accessorySwiper",{
+        slidesPerView:4,
+        spaceBetween:20,
+        loop:true,
+        speed:900,
+
+        autoplay:{
+            delay:4000,
+            disableOnInteraction:false
+        },
+
+        navigation:{
+            nextEl:".acc-next",
+            prevEl:".acc-prev"
+        },
+        
+        breakpoints:{
+            0:{slidesPerView:1},
+            576:{slidesPerView:2},
+            768:{slidesPerView:3},
+            1024:{slidesPerView:4}
+        }
+    });
+
+    document.querySelectorAll(".accordion-header").forEach(btn =>{
+        btn.addEventListener("click",()=>{
+            const content=btn.nextElementSibling;
+        
+            document.querySelectorAll(".accordion-content").forEach(c=>{
+                if (c !==content) c.style.maxHeight=null;
+            });
+
+            document.querySelectorAll(".accordion-header").forEach(h=>{
+                if(h !==btn) h.classList.remove("active");
+            });
+
+            btn.classList.toggle("active");
+
+            if (btn.classList.contains("active")) {
+                content.style.maxHeight=content.scrollHeight + "px";
+            }  else {
+                content.style.maxHeight=null;
+            }
+        });
+    });
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
